@@ -1,0 +1,45 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">RentACar</string>
+
+    <!-- Main / Header -->
+    <string name="dark_mode">Dark Mode</string>
+    <string name="balance_label">Balance: %1$d Credits</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search by name or model</string>
+
+    <!-- Actions -->
+    <string name="next">Next</string>
+    <string name="rent">Rent</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Labels -->
+    <string name="favourites">Favourites</string>
+    <string name="days_slider_label">Days</string>
+    <string name="total_cost">Total: %1$d credits</string>
+    <string name="credits_per_day">%1$d credits/day</string>
+
+    <!-- Sort menu -->
+    <string name="sort_by_rating">Sort by Rating</string>
+    <string name="sort_by_year">Sort by Year</string>
+    <string name="sort_by_cost">Sort by Cost</string>
+
+    <!-- Feedback / Toasts -->
+    <string name="no_cars_available">No cars available</string>
+    <string name="fav_toggled_for">Toggled favourite for %1$s</string>
+    <string name="added_to_favourites">Added to favourites</string>
+    <string name="removed_from_favourites">Removed from favourites</string>
+    <string name="booking_ok">Booked %1$s</string>
+    <string name="booking_cancelled">Booking cancelled</string>
+    <string name="booking_invalid">Insufficient balance or exceeds per-rental limit</string>
+    <string name="rent_flow_coming_next">Rent flow coming next…</string>
+
+    <!-- Accessibility -->
+    <string name="car_image_content_desc">Car image</string>
+    <string name="fav_toggle_content_desc">Toggle favourite</string>
+
+    <!-- Misc placeholders -->
+    <string name="fav_item_placeholder">Car</string>
+</resources>
